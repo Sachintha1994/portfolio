@@ -28,6 +28,15 @@ const portfolioProjects: {
   tags: string[];
 }[] = [
   {
+    title: "PerfMon",
+    description:
+      "Live performance monitor and benchmark desktop app for Windows featuring real-time CPU, memory, disk, network, battery, and temperature dashboards, hardware health & throttling detection, and local AI diagnostics with Ollama.",
+    image: "/perfmon.png",
+    liveUrl: "https://github.com/Sachintha1994/perfmon/releases/latest",
+    githubUrl: "https://github.com/Sachintha1994/perfmon",
+    tags: ["Python", "JavaScript", "Desktop App", "Windows", "Ollama AI"],
+  },
+  {
     title: "DhiraaguPay",
     description: "Mobile payment platform for Dhiraagu — Maldives' leading telecom operator. Built with Java and Spring Boot microservices, deployed on AWS via Docker and Kubernetes with PostgreSQL for data management.",
     image: "/dhiraagupay.png",
@@ -82,7 +91,7 @@ export default function AboutPage() {
         transition={{ duration: 0.5 }}
         className="flex flex-col items-center justify-center mb-12 text-center"
       >
-        <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl">
+        <h1 className="animate-gradient-text text-4xl font-extrabold tracking-tighter sm:text-5xl bg-gradient-to-r from-indigo-500 via-purple-500 to-cyan-400 bg-clip-text text-transparent pb-1">
           About Me
         </h1>
         <p className="mt-4 text-muted-foreground max-w-[700px]">
@@ -98,7 +107,7 @@ export default function AboutPage() {
       >
         {aboutSections.map((section) => (
           <motion.div key={section.title} variants={item}>
-            <Card className="h-full hover:shadow-lg transition-shadow">
+            <Card className="h-full border-border/60 bg-card/70 backdrop-blur-md transition-all duration-300 hover:border-indigo-500/50 hover:shadow-xl hover:shadow-indigo-500/10">
               <CardHeader>
                 <CardTitle className="flex items-center gap-2">
                   {section.icon}
@@ -130,7 +139,7 @@ export default function AboutPage() {
               variants={item}
               className="group relative"
             >
-              <Card className="h-full overflow-hidden hover:shadow-lg transition-all">
+              <Card className="h-full overflow-hidden border-border/60 bg-card/70 backdrop-blur-md transition-all duration-300 hover:border-indigo-500/50 hover:shadow-xl hover:shadow-indigo-500/10">
                 <div
                   className="relative block aspect-video group cursor-pointer overflow-hidden"
                 >

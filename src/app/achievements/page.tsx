@@ -99,7 +99,7 @@ export default function AchievementsPage() {
         transition={{ duration: 0.5 }}
         className="flex flex-col items-center justify-center mb-8 text-center"
       >
-        <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl">
+        <h1 className="animate-gradient-text text-4xl font-extrabold tracking-tighter sm:text-5xl bg-gradient-to-r from-indigo-500 via-purple-500 to-cyan-400 bg-clip-text text-transparent pb-1">
           Achievements
         </h1>
         <p className="mt-2 text-gray-500 dark:text-gray-400 max-w-[700px]">
@@ -117,9 +117,9 @@ export default function AchievementsPage() {
           <motion.div
             key={achievement.title}
             variants={item}
-            className="relative pl-8 py-4 border-l border-gray-200 dark:border-gray-800"
+            className="relative pl-8 py-4 border-l-2 border-indigo-500/30"
           >
-            <div className="absolute left-0 top-5 -translate-x-1/2 p-1 bg-white dark:bg-gray-950 rounded-full border border-gray-200 dark:border-gray-800">
+            <div className="absolute left-0 top-5 -translate-x-1/2 p-1.5 bg-background rounded-full border border-indigo-500/50 text-indigo-500 shadow-sm shadow-indigo-500/25">
               {achievement.icon}
             </div>
 

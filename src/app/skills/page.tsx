@@ -80,7 +80,7 @@ export default function SkillsPage() {
         className="flex flex-col items-center justify-center mb-12 text-center"
       >
         <motion.h1 
-          className="text-4xl font-bold tracking-tighter sm:text-5xl"
+          className="animate-gradient-text text-4xl font-extrabold tracking-tighter sm:text-5xl bg-gradient-to-r from-indigo-500 via-purple-500 to-cyan-400 bg-clip-text text-transparent pb-1"
         >
           Skills & Expertise
         </motion.h1>
@@ -103,7 +103,7 @@ export default function SkillsPage() {
             variants={item}
             transition={{ delay: index * 0.1 }}
           >
-            <Card className="group hover:shadow-lg transition-shadow duration-300">
+            <Card className="group border-border/60 bg-card/70 backdrop-blur-md transition-all duration-300 hover:border-indigo-500/50 hover:shadow-xl hover:shadow-indigo-500/10">
               <CardHeader>
                 <CardTitle className="flex items-center gap-2">
                   <motion.div

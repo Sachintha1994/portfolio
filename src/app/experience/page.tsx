@@ -95,7 +95,9 @@ export default function ExperiencePage() {
         transition={{ duration: 0.5 }}
         className="flex flex-col items-center justify-center mb-12 text-center"
       >
-        <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl">Experience</h1>
+        <h1 className="animate-gradient-text text-4xl font-extrabold tracking-tighter sm:text-5xl bg-gradient-to-r from-indigo-500 via-purple-500 to-cyan-400 bg-clip-text text-transparent pb-1">
+          Experience
+        </h1>
         <p className="mt-4 text-gray-500 dark:text-gray-400 max-w-[700px]">
           My professional journey and work experience.
         </p>
@@ -114,11 +116,11 @@ export default function ExperiencePage() {
             className="relative pl-8 pb-8 last:pb-0"
           >
             {index !== experience.length - 1 && (
-              <div className="absolute left-[11px] top-8 h-full w-[2px] bg-gray-200 dark:bg-gray-800" />
+              <div className="absolute left-[11px] top-8 h-full w-[2px] bg-gradient-to-b from-indigo-500/60 via-purple-500/40 to-cyan-500/20" />
             )}
-            <div className="absolute left-0 top-2 h-6 w-6 rounded-full border-2 border-primary bg-background" />
+            <div className="absolute left-0 top-2 h-6 w-6 rounded-full border-2 border-indigo-500 bg-background shadow-sm shadow-indigo-500/40" />
             
-            <Card className="relative">
+            <Card className="relative border-border/60 bg-card/70 backdrop-blur-md transition-all duration-300 hover:border-indigo-500/50 hover:shadow-xl hover:shadow-indigo-500/10">
               <CardHeader>
                 <CardTitle className="flex items-center gap-2">
                   <Briefcase className="h-5 w-5 text-primary" />

@@ -166,7 +166,6 @@ export default function ProjectsPage() {
               size="sm"
               onClick={() => setSortBy("recent")}
               className="rounded-full"
-              disabled={true} // Disable recent sorting for now
             >
               Recent
             </Button>

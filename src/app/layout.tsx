@@ -33,9 +33,9 @@ export const metadata: Metadata = {
     description: 'Software Engineer specializing in Java, Spring Boot, .NET, and cloud-native applications.',
     images: [
       {
-        url: '/og-image.jpg',
-        width: 1200,
-        height: 630,
+        url: '/icon.png',
+        width: 512,
+        height: 512,
         alt: 'Thilina Weerasinghe - Software Engineer'
       }
     ]
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Thilina Weerasinghe | Software Engineer',
     description: 'Software Engineer specializing in Java, Spring Boot, .NET, and cloud-native applications.',
-    images: ['/og-image.jpg'],
+    images: ['/icon.png'],
     creator: '@thilina_w'
   },
   robots: {
@@ -57,10 +57,6 @@ export const metadata: Metadata = {
       'max-image-preview': 'large',
       'max-snippet': -1,
     },
-  },
-  verification: {
-    google: 'your-google-verification-code',
-    yandex: 'your-yandex-verification-code',
   },
   icons: {
     icon: '/icon.png',
