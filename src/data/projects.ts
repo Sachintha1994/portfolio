@@ -1,4 +1,20 @@
-export const projects = [
+export const projects: {
+  title: string;
+  description: string;
+  tags: string[];
+  github: string;
+  download?: string;
+  repo: { owner: string; name: string };
+}[] = [
+  {
+    title: "PerfMon",
+    description:
+      "A live performance monitor and benchmark desktop app for Windows featuring real-time CPU, memory, disk, network, battery, and temperature dashboards, hardware health & throttling detection, local AI diagnostics with Ollama, and 4 customizable themes.",
+    tags: ["Python", "JavaScript", "Desktop App", "Windows"],
+    github: "https://github.com/Sachintha1994/perfmon",
+    download: "https://github.com/Sachintha1994/perfmon/releases/latest",
+    repo: { owner: "Sachintha1994", name: "perfmon" },
+  },
   {
     title: "Working Time Application Backend",
     description: "A Spring Boot backend for tracking employee working hours, managing schedules, and generating reports. Features JWT authentication and role-based access.",

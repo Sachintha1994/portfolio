@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
-import { Github, Star } from "lucide-react";
+import { Download, Github, Star } from "lucide-react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import {
@@ -88,7 +88,7 @@ export default function ProjectsPage() {
 
   const getGitHubData = (project: typeof projects[0]) => {
     if (!project.repo) return null;
-    const fullName = `${project.repo.owner}/${project.repo.name}`;
+    const fullName = `${project.repo.owner}/${project.repo.name}`.toLowerCase();
     return githubRepos.find(repo => repo.fullName === fullName);
   };
 
@@ -221,6 +221,14 @@ export default function ProjectsPage() {
                       <Button variant="outline" size="sm">
                         <Github className="w-4 h-4 mr-2" />
                         GitHub
+                      </Button>
+                    </Link>
+                  )}
+                  {project.download && (
+                    <Link href={project.download} target="_blank" rel="noopener noreferrer">
+                      <Button variant="default" size="sm">
+                        <Download className="w-4 h-4 mr-2" />
+                        Download
                       </Button>
                     </Link>
                   )}
