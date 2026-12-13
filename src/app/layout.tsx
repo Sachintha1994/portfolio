@@ -12,7 +12,7 @@ const inter = Inter({
   preload: true,
 });
 
-const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://thilina-weerasinghe.dev'
+const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://thilina-weerasinghe.vercel.app'
 
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),

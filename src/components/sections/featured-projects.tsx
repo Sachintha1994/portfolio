@@ -19,18 +19,18 @@ const featured = [
     download: "https://github.com/Sachintha1994/perfmon/releases/latest",
   },
   {
-    title: "DhiraaguPay",
+    title: "DhiraaguPay & Merchant",
     subtitle: "Enterprise FinTech · Microservices",
     description:
-      "Mobile payment platform for Maldives' leading telecom operator, built with Java & Spring Boot microservices, PostgreSQL, Docker, and Kubernetes on AWS.",
+      "Mobile payment & merchant platform for Maldives' leading telecom operator, built with Java, Spring Boot & Spring Data JPA microservices, PostgreSQL, Docker, and Kubernetes on AWS.",
     image: "/dhiraagupay.png",
     tags: ["Java", "Spring Boot", "PostgreSQL", "AWS", "Kubernetes"],
   },
   {
-    title: "One App",
-    subtitle: "Mobile Banking · High Concurrency",
+    title: "One App (CBM)",
+    subtitle: "Mobile Banking · Commercial Bank Maldives",
     description:
-      "One-stop mobile banking and financial services platform powered by scalable Spring Boot backend APIs supporting thousands of concurrent users.",
+      "One-stop mobile banking and financial services platform for Commercial Bank of Maldives, powered by scalable Spring Boot backend APIs and cloud-native microservices.",
     image: "/oneapp.png",
     tags: ["Java", "Spring Boot", "Microservices", "Docker", "AWS"],
   },

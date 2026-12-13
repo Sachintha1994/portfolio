@@ -1,44 +1,55 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Users, Star, Trophy, Calendar, Award } from "lucide-react";
+import { Users, Star, Trophy, Calendar, Award, ShieldCheck } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 
 const achievements = [
   {
-    category: "Certifications",
+    category: "Professional Qualifications",
     icon: <Award className="h-5 w-5" />,
     items: [
       {
-        title: "Microsoft Certified: Azure Fundamentals (AZ-900)",
-        description: "Earned the Microsoft Azure Fundamentals certification, demonstrating understanding of cloud concepts, Azure services, security, privacy, compliance, and trust.",
-        year: "2024"
+        title: "Oracle Cloud Infrastructure 2025 Certified Foundations Associate",
+        description:
+          "Earned the Oracle Cloud Infrastructure (OCI) 2025 Foundations Associate certification, demonstrating strong foundational knowledge of cloud concepts, core OCI services, security, and cloud architecture.",
+        year: "2025",
       },
       {
-        title: "AWS Certified Cloud Practitioner",
-        description: "Earned the AWS Certified Cloud Practitioner certification, validating overall understanding of the AWS Cloud, services, and core concepts.",
-        year: "2024"
-      },
-      {
-        title: "Oracle Certified Associate: Java SE 8 Programmer",
-        description: "Earned the Oracle Java SE 8 OCA certification, demonstrating proficiency in Java fundamentals, object-oriented concepts, and Java programming.",
-        year: "2023"
+        title: "Associate Member — Institute of Engineers Sri Lanka (IESL)",
+        description:
+          "Recognized as an Associate Member of the Institute of Engineers Sri Lanka (IESL), the premier professional engineering body in Sri Lanka.",
+        year: "2021-Present",
       },
     ],
   },
   {
-    category: "Professional Achievements",
+    category: "Professional Milestones",
     icon: <Trophy className="h-5 w-5" />,
     items: [
       {
         title: "Software Engineer at PayMedia",
-        description: "Joined as a full-time Software Engineer at PayMedia, contributing to major fintech platforms including DhiraaguPay and One App, serving thousands of users across the Maldives.",
-        year: "2024"
+        description:
+          "Building scalable cloud fintech microservices and APIs for major production platforms including DhiraaguPay, DhiraaguPay Merchant, and One App by Commercial Bank Maldives.",
+        year: "2024-Present",
       },
       {
         title: "Associate Software Engineer at Xeleris Inc.",
-        description: "Promoted from intern to Associate Software Engineer at Xeleris Inc., working on the LoopNet real estate platform with Spring Boot and Angular.",
-        year: "2023"
+        description:
+          "Engineered scalable backend APIs, microservices architecture, and database performance optimizations (caching & indexing) for the LoopNet platform.",
+        year: "2023-2024",
+      },
+    ],
+  },
+  {
+    category: "Open Source & Personal",
+    icon: <Users className="h-5 w-5" />,
+    items: [
+      {
+        title: "Creator of PerfMon (Open Source)",
+        description:
+          "Designed and released PerfMon, a Windows desktop performance monitor & benchmark application featuring real-time hardware dashboards, throttling detection, and local AI diagnostics via Ollama.",
+        year: "2025-Present",
       },
     ],
   },
@@ -47,31 +58,27 @@ const achievements = [
     icon: <Star className="h-5 w-5" />,
     items: [
       {
-        title: "Bachelor of Science in Engineering",
-        description: "Graduated with a B.Sc. in Engineering from the University of Peradeniya, Sri Lanka — one of the most prestigious engineering programs in the country.",
-        year: "2021"
+        title: "Bachelor of Science in Engineering — University of Peradeniya",
+        description:
+          "Graduated from the Faculty of Engineering, University of Peradeniya — one of the most prestigious engineering faculties in Sri Lanka.",
+        year: "2021",
       },
-    ],
-  },
-  {
-    category: "Community",
-    icon: <Users className="h-5 w-5" />,
-    items: [
       {
-        title: "Open Source Contributor",
-        description: "Actively contributing to open-source projects on GitHub, including personal tools for working time tracking, user management backends, and DevOps automation.",
-        year: "2023-Present"
+        title: "G.C.E. Advanced Level Examination (2A, 1B)",
+        description:
+          "Achieved 2A and 1B passes in the Physical Science stream at Rajapaksa Central College.",
+        year: "2015",
       },
     ],
   },
 ];
 
 // Flatten all achievements into a single timeline
-const timelineItems = achievements.flatMap(category =>
-  category.items.map(item => ({
+const timelineItems = achievements.flatMap((category) =>
+  category.items.map((item) => ({
     ...item,
     category: category.category,
-    icon: category.icon
+    icon: category.icon,
   }))
 );
 
@@ -97,13 +104,17 @@ export default function AchievementsPage() {
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.5 }}
-        className="flex flex-col items-center justify-center mb-8 text-center"
+        className="flex flex-col items-center justify-center mb-10 text-center"
       >
+        <div className="inline-flex items-center gap-2 rounded-full border border-indigo-500/25 bg-indigo-500/10 px-3.5 py-1 text-xs font-medium text-indigo-600 dark:text-indigo-300 mb-4">
+          <ShieldCheck className="h-3.5 w-3.5" />
+          <span>Verified Qualifications &amp; Milestones</span>
+        </div>
         <h1 className="animate-gradient-text text-4xl font-extrabold tracking-tighter sm:text-5xl bg-gradient-to-r from-indigo-500 via-purple-500 to-cyan-400 bg-clip-text text-transparent pb-1">
           Achievements
         </h1>
-        <p className="mt-2 text-gray-500 dark:text-gray-400 max-w-[700px]">
-          My certifications, professional milestones, and notable accomplishments
+        <p className="mt-2 text-muted-foreground max-w-[700px]">
+          My professional qualifications, certifications, career milestones, and open-source contributions.
         </p>
       </motion.div>
 
@@ -123,15 +134,15 @@ export default function AchievementsPage() {
               {achievement.icon}
             </div>
 
-            <div className="flex items-center gap-2 mb-1">
-              <h3 className="font-medium text-base">{achievement.title}</h3>
-              <Badge variant="outline" className="ml-auto flex items-center gap-1">
+            <div className="flex flex-wrap items-center gap-2 mb-1">
+              <h3 className="font-semibold text-base">{achievement.title}</h3>
+              <Badge variant="outline" className="ml-auto flex items-center gap-1 shrink-0">
                 <Calendar className="h-3 w-3" />
                 <span>{achievement.year}</span>
               </Badge>
             </div>
 
-            <p className="text-sm text-gray-500 dark:text-gray-400">
+            <p className="text-sm text-muted-foreground leading-relaxed">
               {achievement.description}
             </p>
 

@@ -63,6 +63,7 @@ interface GitHubRepo {
   description: string | null;
   language: string | null;
   url: string;
+  updatedAt?: string;
 }
 
 export default function ProjectsPage() {
@@ -76,7 +77,6 @@ export default function ProjectsPage() {
         const response = await fetch('/api/github-stars');
         if (!response.ok) throw new Error('Failed to fetch repositories');
         const data = await response.json();
-        console.log(data);
         setGithubRepos(data);
       } catch (error) {
         console.error('Error fetching repositories:', error);
@@ -102,10 +102,12 @@ export default function ProjectsPage() {
       if (sortBy === "stars") {
         const aStars = getGitHubData(a)?.stars || 0;
         const bStars = getGitHubData(b)?.stars || 0;
-        return bStars - aStars;
+        if (bStars !== aStars) return bStars - aStars;
+        return (b.featured ? 1 : 0) - (a.featured ? 1 : 0);
       }
-      // Add recent sorting logic here if needed
-      return 0;
+      const aDate = getGitHubData(a)?.updatedAt ? new Date(getGitHubData(a)!.updatedAt!).getTime() : 0;
+      const bDate = getGitHubData(b)?.updatedAt ? new Date(getGitHubData(b)!.updatedAt!).getTime() : 0;
+      return bDate - aDate;
     });
 
   const toggleTag = (tag: string) => {

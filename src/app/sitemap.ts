@@ -2,7 +2,7 @@ export const dynamic = "force-static";
 export const revalidate = false;
 
 export default async function sitemap() {
-  const baseUrl = "https://thilina-weerasinghe.vercel.app"; // Update with your actual domain later
+  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || "https://thilina-weerasinghe.vercel.app";
   const buildDate = new Date().toISOString();
 
   const staticUrls = [

@@ -10,12 +10,12 @@ const aboutSections = [
   {
     title: "Hello World!",
     icon: <Heart className="h-5 w-5 text-primary" />,
-    content: "I'm Thilina Weerasinghe, a passionate Software Engineer with hands-on experience building scalable backend services and full-stack applications. I love crafting clean architectures, solving complex distributed systems problems, and delivering products that make a real difference.",
+    content: "I'm Thilina Weerasinghe, a dedicated Software Engineer with expertise in Java and .NET, delivering high-quality, scalable solutions. I specialize in requirements analysis, system architecture, and code optimization, aligning technical solutions with business goals.",
   },
   {
     title: "What I Do",
     icon: <Rocket className="h-5 w-5 text-primary" />,
-    content: "I specialize in Java and Spring Boot for robust backend development, and extend my skills to the frontend with React and Angular. I'm experienced deploying cloud-native applications on AWS using Docker and Kubernetes, and I enjoy building everything from mobile payment platforms to real estate portals.",
+    content: "I build scalable cloud fintech platforms and microservices using Java, Spring Boot, Spring Data JPA, and PostgreSQL, deployed on AWS with Docker and Kubernetes. I also build full-stack web apps with Angular, React, and ASP.NET, and open-source desktop tools like PerfMon.",
   },
 ];
 
@@ -37,14 +37,16 @@ const portfolioProjects: {
     tags: ["Python", "JavaScript", "Desktop App", "Windows", "Ollama AI"],
   },
   {
-    title: "DhiraaguPay",
-    description: "Mobile payment platform for Dhiraagu — Maldives' leading telecom operator. Built with Java and Spring Boot microservices, deployed on AWS via Docker and Kubernetes with PostgreSQL for data management.",
+    title: "DhiraaguPay & Merchant",
+    description:
+      "Mobile payment and merchant platform for Dhiraagu — Maldives' leading telecom operator. Built with Java, Spring Boot, and Spring Data JPA microservices, deployed on AWS via Docker and Kubernetes with PostgreSQL.",
     image: "/dhiraagupay.png",
     tags: ["Java", "Spring Boot", "PostgreSQL", "Docker", "Kubernetes", "AWS"],
   },
   {
-    title: "One App",
-    description: "A comprehensive one-stop mobile banking and financial services application. Developed scalable backend APIs and microservices with Spring Boot, supporting thousands of concurrent users.",
+    title: "One App — Commercial Bank Maldives",
+    description:
+      "A comprehensive one-stop mobile banking and financial services application for Commercial Bank of Maldives. Developed scalable backend APIs and microservices with Java, Spring Boot, and PostgreSQL.",
     image: "/oneapp.png",
     tags: ["Java", "Spring Boot", "PostgreSQL", "Microservices", "AWS", "Docker"],
   },
