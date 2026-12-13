@@ -39,6 +39,14 @@ const portfolioProjects: {
     tags: ["Python", "JavaScript", "Desktop App", "Windows", "Ollama AI"],
   },
   {
+    title: "AI Crypto Trading Bot",
+    description:
+      "AI-enhanced Binance Spot trading bot featuring a multi-coin scanner, MTF EMA-200 trend filter, Gemini AI & Fear & Greed validation, ATR dynamic stop-loss, fast Moon Ladder, Telegram/Discord alerts, and an interactive Streamlit dashboard.",
+    image: "/trading-bot.jpg",
+    githubUrl: "https://github.com/Sachintha1994/Trading-Bot",
+    tags: ["Python", "Gemini AI", "Binance API", "Streamlit", "FinTech"],
+  },
+  {
     title: "DhiraaguPay & Merchant",
     description:
       "Production mobile payment and merchant ecosystem for Maldives' leading telecom operator. Engineered scalable Java & Spring Boot microservices with Spring Data JPA and PostgreSQL, orchestrated on AWS via Docker and Kubernetes.",

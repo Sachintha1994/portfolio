@@ -18,6 +18,15 @@ export const projects: {
     repo: { owner: "Sachintha1994", name: "perfmon" },
   },
   {
+    title: "AI Crypto Trading Bot",
+    description:
+      "AI-enhanced Binance Spot trading bot featuring a multi-coin scanner, MTF EMA-200 trend filter, Gemini AI & Fear & Greed validation, ATR dynamic stop-loss, fast Moon Ladder profit-taking, Telegram/Discord alerts, and an interactive Streamlit dashboard.",
+    tags: ["Python", "Gemini AI", "Binance API", "Streamlit", "FinTech"],
+    github: "https://github.com/Sachintha1994/Trading-Bot",
+    featured: true,
+    repo: { owner: "Sachintha1994", name: "Trading-Bot" },
+  },
+  {
     title: "Working Time Application Backend",
     description:
       "A Spring Boot backend for tracking employee working hours, managing schedules, and generating reports. Features JWT authentication and role-based access.",

@@ -42,6 +42,15 @@ const featured = [
     download: "https://github.com/Sachintha1994/perfmon/releases/latest",
   },
   {
+    title: "AI Crypto Trading Bot",
+    subtitle: "AI FinTech · Binance Spot & Gemini AI",
+    description:
+      "AI-enhanced Binance Spot trading bot with multi-coin scanner, MTF EMA-200 filter, Gemini AI + Fear & Greed validation, ATR dynamic stop-loss, fast Moon Ladder, Telegram/Discord alerts & Streamlit dashboard.",
+    image: "/trading-bot.jpg",
+    tags: ["Python", "Gemini AI", "Binance API", "Streamlit"],
+    github: "https://github.com/Sachintha1994/Trading-Bot",
+  },
+  {
     title: "DhiraaguPay & Merchant",
     subtitle: "Enterprise FinTech · Microservices",
     description:
@@ -145,7 +154,7 @@ export function FeaturedProjects() {
           </p>
         </motion.div>
 
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-6 md:grid-cols-2">
           {featured.map((project, idx) => (
             <motion.div
               key={project.title}
