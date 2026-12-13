@@ -124,7 +124,9 @@ export default function ProjectsPage() {
         transition={{ duration: 0.5 }}
         className="flex flex-col items-center justify-center mb-12 text-center"
       >
-        <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl">Projects</h1>
+        <h1 className="animate-gradient-text text-4xl font-extrabold tracking-tighter sm:text-5xl bg-gradient-to-r from-indigo-500 via-purple-500 to-cyan-400 bg-clip-text text-transparent pb-1">
+          Projects
+        </h1>
         <p className="mt-4 text-gray-500 dark:text-gray-400 max-w-[700px]">
           A collection of my open-source projects and personal works.
         </p>
@@ -139,7 +141,11 @@ export default function ProjectsPage() {
                 variant={selectedTags.includes(tag) ? "default" : "outline"}
                 size="sm"
                 onClick={() => toggleTag(tag)}
-                className="rounded-full"
+                className={`rounded-full transition-all ${
+                  selectedTags.includes(tag)
+                    ? "border-0 bg-gradient-to-r from-indigo-500 via-purple-500 to-cyan-500 text-white shadow-md shadow-indigo-500/20"
+                    : "bg-background/60 backdrop-blur-sm hover:border-indigo-500/50"
+                }`}
               >
                 {tag}
               </Button>
@@ -177,13 +183,21 @@ export default function ProjectsPage() {
         {filteredProjects.map((project) => {
           const githubData = getGitHubData(project);
           return (
-            <motion.div key={project.title} variants={item}>
-              <Card className="h-full flex flex-col">
+            <motion.div
+              key={project.title}
+              variants={item}
+              whileHover={{ y: -6 }}
+              transition={{ type: "spring", stiffness: 300, damping: 22 }}
+            >
+              <Card className="group relative h-full flex flex-col overflow-hidden border-border/60 bg-card/70 backdrop-blur-md transition-all duration-300 hover:border-indigo-500/50 hover:shadow-xl hover:shadow-indigo-500/10">
+                <div className="h-1 w-full bg-gradient-to-r from-indigo-500 via-purple-500 to-cyan-400 opacity-70 transition-opacity duration-300 group-hover:opacity-100" />
                 <CardHeader>
-                  <CardTitle className="flex items-start justify-between">
-                    <span className="text-lg">{project.title}</span>
+                  <CardTitle className="flex items-start justify-between gap-2">
+                    <span className="text-lg transition-colors group-hover:text-indigo-500 dark:group-hover:text-indigo-400">
+                      {project.title}
+                    </span>
                     {githubData && (
-                      <span className="flex items-center text-sm text-yellow-500">
+                      <span className="flex items-center text-sm text-yellow-500 shrink-0">
                         <Star className="mr-1 h-4 w-4 fill-yellow-500" />
                         {githubData.stars}
                       </span>
@@ -226,7 +240,11 @@ export default function ProjectsPage() {
                   )}
                   {project.download && (
                     <Link href={project.download} target="_blank" rel="noopener noreferrer">
-                      <Button variant="default" size="sm">
+                      <Button
+                        variant="default"
+                        size="sm"
+                        className="border-0 bg-gradient-to-r from-indigo-500 via-purple-500 to-cyan-500 text-white shadow-sm shadow-indigo-500/25 hover:shadow-md hover:shadow-purple-500/35"
+                      >
                         <Download className="w-4 h-4 mr-2" />
                         Download
                       </Button>

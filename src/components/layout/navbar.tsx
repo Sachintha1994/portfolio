@@ -3,6 +3,7 @@
 import { useState, useRef } from "react";
 import { usePathname } from "next/navigation";
 import Link from "next/link";
+import { motion } from "framer-motion";
 import { ModeToggle } from "@/components/theme-toggle";
 import { Button } from "@/components/ui/button";
 import { Code2, Menu } from "lucide-react";
@@ -108,14 +109,14 @@ export function Navbar() {
       onTouchStart={handleTouchStart}
       onTouchMove={handleTouchMove}
       onTouchEnd={handleTouchEnd}
-      className="sticky top-0 z-50 w-full bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60"
+      className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/75 backdrop-blur-xl supports-[backdrop-filter]:bg-background/60"
     >
       <div className="container flex h-14 items-center">
         {/* Desktop Navigation */}
         <div className="hidden md:flex w-full items-center justify-between">
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-2 group">
-            <div className="flex items-center justify-center w-8 h-8 rounded-lg bg-primary text-primary-foreground">
+            <div className="flex items-center justify-center w-8 h-8 rounded-lg bg-gradient-to-br from-indigo-500 via-purple-500 to-cyan-500 text-white shadow-md shadow-indigo-500/25 transition-shadow group-hover:shadow-purple-500/40">
               <Code2 className="h-4 w-4 transition-transform duration-300 group-hover:-rotate-45" />
             </div>
           </Link>
@@ -135,15 +136,21 @@ export function Navbar() {
                   }`}
                 >
                   <span className="relative z-10">{route.label}</span>
-                  <span
-                    className={`absolute inset-0 rounded-md transition-all duration-300 ease-out ${
-                      isActive
-                        ? "bg-primary/15 scale-100 opacity-100"
-                        : "bg-primary/10 scale-95 opacity-0 group-hover:scale-100 group-hover:opacity-100"
-                    }`}
-                  />
-                  {isActive && (
-                    <span className="absolute bottom-0 left-1/2 -translate-x-1/2 h-0.5 w-4 rounded-full bg-primary" />
+                  {isActive ? (
+                    <>
+                      <motion.span
+                        layoutId="navbar-active-pill"
+                        transition={{ type: "spring", stiffness: 380, damping: 30 }}
+                        className="absolute inset-0 rounded-md bg-gradient-to-r from-indigo-500/15 via-purple-500/15 to-cyan-500/15 border border-indigo-500/20"
+                      />
+                      <motion.span
+                        layoutId="navbar-active-bar"
+                        transition={{ type: "spring", stiffness: 380, damping: 30 }}
+                        className="absolute bottom-0 left-1/2 -translate-x-1/2 h-0.5 w-5 rounded-full bg-gradient-to-r from-indigo-500 via-purple-500 to-cyan-400"
+                      />
+                    </>
+                  ) : (
+                    <span className="absolute inset-0 rounded-md bg-primary/10 scale-95 opacity-0 transition-all duration-300 ease-out group-hover:scale-100 group-hover:opacity-100" />
                   )}
                 </Link>
               );
