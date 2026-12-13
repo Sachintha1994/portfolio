@@ -8,14 +8,16 @@ import Link from "next/link";
 
 const aboutSections = [
   {
-    title: "Hello World!",
+    title: "Who I Am",
     icon: <Heart className="h-5 w-5 text-primary" />,
-    content: "I'm Thilina Weerasinghe, a dedicated Software Engineer with expertise in Java and .NET, delivering high-quality, scalable solutions. I specialize in requirements analysis, system architecture, and code optimization, aligning technical solutions with business goals.",
+    content:
+      "I'm Thilina Weerasinghe, a Software Engineer and University of Peradeniya Engineering graduate (Associate Member, IESL) based in Sri Lanka. I specialize in Java, Spring Boot, and .NET—focusing on clean system architecture, performance optimization, and aligning technical execution with real business impact.",
   },
   {
-    title: "What I Do",
+    title: "What I Build",
     icon: <Rocket className="h-5 w-5 text-primary" />,
-    content: "I build scalable cloud fintech platforms and microservices using Java, Spring Boot, Spring Data JPA, and PostgreSQL, deployed on AWS with Docker and Kubernetes. I also build full-stack web apps with Angular, React, and ASP.NET, and open-source desktop tools like PerfMon.",
+    content:
+      "At PayMedia, I engineer secure, high-availability cloud fintech microservices powering platforms like DhiraaguPay and Commercial Bank of Maldives' One App using Java, Spring Boot, PostgreSQL, Docker, Kubernetes, and AWS. Outside enterprise work, I build full-stack web apps and open-source tools like PerfMon.",
   },
 ];
 
@@ -30,7 +32,7 @@ const portfolioProjects: {
   {
     title: "PerfMon",
     description:
-      "Live performance monitor and benchmark desktop app for Windows featuring real-time CPU, memory, disk, network, battery, and temperature dashboards, hardware health & throttling detection, and local AI diagnostics with Ollama.",
+      "Open-source Windows desktop performance monitor & benchmark suite featuring real-time CPU, RAM, disk, network, battery, and thermal dashboards, hardware throttling detection, and local AI diagnostics powered by Ollama.",
     image: "/perfmon.png",
     liveUrl: "https://github.com/Sachintha1994/perfmon/releases/latest",
     githubUrl: "https://github.com/Sachintha1994/perfmon",
@@ -39,35 +41,38 @@ const portfolioProjects: {
   {
     title: "DhiraaguPay & Merchant",
     description:
-      "Mobile payment and merchant platform for Dhiraagu — Maldives' leading telecom operator. Built with Java, Spring Boot, and Spring Data JPA microservices, deployed on AWS via Docker and Kubernetes with PostgreSQL.",
+      "Production mobile payment and merchant ecosystem for Maldives' leading telecom operator. Engineered scalable Java & Spring Boot microservices with Spring Data JPA and PostgreSQL, orchestrated on AWS via Docker and Kubernetes.",
     image: "/dhiraagupay.png",
     tags: ["Java", "Spring Boot", "PostgreSQL", "Docker", "Kubernetes", "AWS"],
   },
   {
     title: "One App — Commercial Bank Maldives",
     description:
-      "A comprehensive one-stop mobile banking and financial services application for Commercial Bank of Maldives. Developed scalable backend APIs and microservices with Java, Spring Boot, and PostgreSQL.",
+      "All-in-one mobile banking and financial services platform for Commercial Bank of Maldives. Built secure, high-throughput Spring Boot APIs and cloud-native microservices engineered for reliability at scale.",
     image: "/oneapp.png",
     tags: ["Java", "Spring Boot", "PostgreSQL", "Microservices", "AWS", "Docker"],
   },
   {
     title: "LoopNet",
-    description: "A feature-rich real estate listing and search platform built with Spring Boot on the backend and Angular on the frontend, backed by MySQL for property data management.",
+    description:
+      "High-volume cloud platform built with Spring Boot microservices, Spring Data JPA, Angular, and MySQL—featuring database caching and indexing optimizations that significantly reduced query response times.",
     image: "/loopnet.png",
     liveUrl: "https://www.loopnet.com",
-    tags: ["Spring Boot", "Angular", "MySQL", "REST API"],
+    tags: ["Spring Boot", "Angular", "MySQL", "Microservices"],
   },
   {
     title: "Blog Post Controller System",
-    description: "A full-featured content management system for creating, editing, and publishing blog posts. Built with C# and ASP.NET Core MVC backed by SQL Server, with an Angular frontend.",
+    description:
+      "Full-stack content management platform for authoring, managing, and publishing articles with RESTful third-party API integrations. Built with C#, ASP.NET, Dapper, MS SQL, and Angular.",
     image: "/blogpost.png",
-    tags: ["C#", "ASP.NET Core", "SQL Server", "Angular"],
+    tags: ["C#", "ASP.NET", "Dapper", "MS SQL", "Angular"],
   },
   {
     title: "Point of Sale System",
-    description: "A robust POS application for retail businesses with inventory management, sales tracking, receipts, and daily reporting. Built using C#, ASP.NET, and SQL Server with an Angular-powered UI.",
+    description:
+      "Retail POS solution covering inventory management, billing, receipts, and daily sales reporting—engineered for fast transaction throughput using C#, ASP.NET, Dapper, MS SQL, and Angular.",
     image: "/pos.png",
-    tags: ["C#", "ASP.NET", "SQL Server", "Angular"],
+    tags: ["C#", "ASP.NET", "Dapper", "MS SQL", "Angular"],
   },
 ];
 
