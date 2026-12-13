@@ -93,6 +93,18 @@ export default function AboutPage() {
         transition={{ duration: 0.5 }}
         className="flex flex-col items-center justify-center mb-12 text-center"
       >
+        <div className="mb-5 rounded-full p-[3px] bg-gradient-to-tr from-indigo-500 via-purple-500 to-cyan-400 shadow-lg shadow-indigo-500/20">
+          <div className="relative h-24 w-24 md:h-28 md:w-28 overflow-hidden rounded-full bg-background">
+            <Image
+              src="/profile.jpg"
+              alt="Thilina Weerasinghe"
+              fill
+              priority
+              sizes="(max-width: 768px) 96px, 112px"
+              className="object-cover"
+            />
+          </div>
+        </div>
         <h1 className="animate-gradient-text text-4xl font-extrabold tracking-tighter sm:text-5xl bg-gradient-to-r from-indigo-500 via-purple-500 to-cyan-400 bg-clip-text text-transparent pb-1">
           About Me
         </h1>

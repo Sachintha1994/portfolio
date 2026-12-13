@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Github, Linkedin, Mail, FileText, Sparkles } from "lucide-react";
@@ -29,6 +30,27 @@ const socialLinks = [
 export function Hero() {
   return (
     <div className="container relative flex flex-col items-center justify-center gap-6 py-20 md:py-32">
+      {/* Profile Avatar */}
+      <motion.div
+        initial={{ opacity: 0, scale: 0.85 }}
+        animate={{ opacity: 1, scale: 1 }}
+        transition={{ duration: 0.5, ease: "easeOut" }}
+        className="relative"
+      >
+        <div className="rounded-full p-[3px] bg-gradient-to-tr from-indigo-500 via-purple-500 to-cyan-400 shadow-lg shadow-indigo-500/25">
+          <div className="relative h-28 w-28 md:h-32 md:w-32 overflow-hidden rounded-full bg-background">
+            <Image
+              src="/profile.jpg"
+              alt="Thilina Weerasinghe"
+              fill
+              priority
+              sizes="(max-width: 768px) 112px, 128px"
+              className="object-cover"
+            />
+          </div>
+        </div>
+      </motion.div>
+
       {/* Status badge */}
       <motion.div
         initial={{ opacity: 0, scale: 0.9, y: -10 }}

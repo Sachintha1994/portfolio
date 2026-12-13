@@ -31,20 +31,11 @@ export const metadata: Metadata = {
     siteName: 'Thilina Weerasinghe - Portfolio',
     title: 'Thilina Weerasinghe | Software Engineer',
     description: 'Software Engineer specializing in Java, Spring Boot, .NET, and cloud-native applications.',
-    images: [
-      {
-        url: '/icon.png',
-        width: 512,
-        height: 512,
-        alt: 'Thilina Weerasinghe - Software Engineer'
-      }
-    ]
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Thilina Weerasinghe | Software Engineer',
     description: 'Software Engineer specializing in Java, Spring Boot, .NET, and cloud-native applications.',
-    images: ['/icon.png'],
     creator: '@thilina_w'
   },
   robots: {

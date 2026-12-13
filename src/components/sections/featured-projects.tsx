@@ -3,9 +3,32 @@
 import { motion } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Download, Github } from "lucide-react";
+import { ArrowRight, Award, Briefcase, Cpu, Download, Github, Layers } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+
+const highlights = [
+  {
+    icon: Briefcase,
+    value: "3+ Years",
+    label: "Software Engineering",
+  },
+  {
+    icon: Layers,
+    value: "FinTech & Cloud",
+    label: "DhiraaguPay & One App",
+  },
+  {
+    icon: Award,
+    value: "OCI 2025",
+    label: "Oracle Cloud Certified",
+  },
+  {
+    icon: Cpu,
+    value: "Open Source",
+    label: "Creator of PerfMon",
+  },
+];
 
 const featured = [
   {
@@ -53,6 +76,35 @@ const coreStack = [
 export function FeaturedProjects() {
   return (
     <section className="container pb-24 space-y-20">
+      {/* Quick Stats / Highlights Bar */}
+      <motion.div
+        initial={{ opacity: 0, y: 16 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.5 }}
+        className="grid grid-cols-2 gap-4 md:grid-cols-4 max-w-4xl mx-auto"
+      >
+        {highlights.map((stat) => {
+          const Icon = stat.icon;
+          return (
+            <div
+              key={stat.label}
+              className="flex flex-col items-center text-center rounded-xl border border-border/60 bg-card/60 p-4 backdrop-blur-md transition-all duration-300 hover:border-indigo-500/40 hover:shadow-lg hover:shadow-indigo-500/10"
+            >
+              <div className="mb-2 flex h-9 w-9 items-center justify-center rounded-lg bg-gradient-to-br from-indigo-500/15 via-purple-500/15 to-cyan-500/15 text-indigo-500 dark:text-indigo-400">
+                <Icon className="h-4 w-4" />
+              </div>
+              <span className="text-lg font-bold tracking-tight text-foreground">
+                {stat.value}
+              </span>
+              <span className="text-xs text-muted-foreground mt-0.5">
+                {stat.label}
+              </span>
+            </div>
+          );
+        })}
+      </motion.div>
+
       {/* Core Tech Stack Strip */}
       <motion.div
         initial={{ opacity: 0, y: 16 }}
